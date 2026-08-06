@@ -23,4 +23,8 @@ module ex;
       #0.5$display("%b %b",q,q[3]);
       @(posedge clk); end
     $finish; end
+  initial begin
+    $dumpfile("vending_machine.vcd");
+    $dumpvars(0, ex);
+end
      endmodule
